@@ -1,0 +1,19 @@
+# Qt
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# Сборка
+build*/
+*.exe
+*.app
+*.o
+*.obj
+
+# Qt Creator
+.debug/
+.release/
+
+# Системные
+.DS_Store
+Thumbs.db
